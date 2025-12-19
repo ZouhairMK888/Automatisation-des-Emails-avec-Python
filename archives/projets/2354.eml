@@ -1,0 +1,93 @@
+Delivered-To: zouhairmk888@gmail.com
+Received: by 2002:ab0:718d:0:b0:93f:5d9b:d1b0 with SMTP id l13csp94773uao;
+        Fri, 19 Dec 2025 02:11:47 -0800 (PST)
+X-Received: by 2002:a05:6000:240e:b0:430:f272:3481 with SMTP id ffacd0b85a97d-4324e4fabadmr2588585f8f.31.1766139106804;
+        Fri, 19 Dec 2025 02:11:46 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1766139106; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Eo7DiaZI9R7rP6rr1x4cC0tUw6/JYaUdAgzBzXvgOTGmlHmIqcaVbdEde8NEmpMhKG
+         /WB+2IQiWbLK287ijDHW2ldaeWkfPGI4cj1fvGiKOsxcPHdmi33bRKFSJR8JVWR1FbwK
+         8q41Gjpg8BLZiDTQsv2/lF8k76sp2doamja90wNfkFny8tA+8WGJ3qFXezONOMVOz6Jg
+         DlM1nm5jUXwuJkBLAUcpHVmDEe2XW000ugxHOVAci7NspLt8i0okU6lAh8Aekn5vu6qQ
+         7VUqbijLIJ6OfFd8yAeR2LAem47nYyeGzIuRnaGEPPl+R1dunKm8u24ltx6QYI12Op0F
+         nXMQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:content-transfer-encoding:subject:to:from:date
+         :message-id:dkim-signature;
+        bh=iHC44q0ZDiZdGQ30eJTSFiTOvLHbcrWxaXnNPpJIDl4=;
+        fh=KgHSLt+J3PiXkYvZvIE9oBiyMab3emiH4A01lpetKaQ=;
+        b=Lisa0jIiUrnMXyTQM3s+Y6Y8PApzA5TO/4AGzodY3M0w+wLgluBAzr2ewLQFIInYJo
+         qXJRRzlg1HyFmoDKRV206fD6q2eESWEHixQV9GjIcbZuhrNZD9Fmf1FO4AalInUXVnDo
+         xSGHGWvToSBWlMiAC4rgBdJyM0RjlfqaLzmBrVjVFXDBH0DGz09Z3p2/raBYVh9LH6yN
+         Y3ibEyChkb7kf5yD+ApkgZsFRUI+tVhOjtscpXxZp7YIN/oHnmnrLV5s8lpowrOYHCy1
+         gn8XO/BqhEKvbcBGwzX/ZCgTq4Nsft7Xa0FWhPTmSd6TpIgle7Bv/TqeWOjmZ3uzOVD0
+         muVA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b="W/INDjc/";
+       spf=pass (google.com: domain of mohamedyassinkoubi@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=mohamedyassinkoubi@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <mohamedyassinkoubi@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id ffacd0b85a97d-4324498a029sor678420f8f.16.2025.12.19.02.11.46
+        for <zouhairmk888@gmail.com>
+        (Google Transport Security);
+        Fri, 19 Dec 2025 02:11:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of mohamedyassinkoubi@gmail.com designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b="W/INDjc/";
+       spf=pass (google.com: domain of mohamedyassinkoubi@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=mohamedyassinkoubi@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1766139106; x=1766743906; dara=google.com;
+        h=mime-version:content-transfer-encoding:subject:to:from:date
+         :message-id:from:to:cc:subject:date:message-id:reply-to;
+        bh=iHC44q0ZDiZdGQ30eJTSFiTOvLHbcrWxaXnNPpJIDl4=;
+        b=W/INDjc/dVJsLTsln+NxkGvTDqHIGKFHxgsBD4yiWKYOIgLKgxbDv8fAwwqn2hhUTo
+         +NRTyrAOwLaCNO4HoxIWbrSrbQWuRCR06wZPypUDAwY9FQvFVkN7vgkO7dXVf6DIQTR/
+         b9zGAbEXHJbiUXuhTWfyy2oC5XtmcZr6P9mH9nS1nghhIGWJdAUUgcPrfGMKfH+Hh81Z
+         XGGgeE+AAkxPZIkkDj+QtH7Lq+9vZYps61jkKvBAK1bRJD39cyUhs8dVgH+CSQC54Qvu
+         uv0aUORBG58XRRujqKpQBPbJYqyymqBRkCt8g63ofl8yDI9fYAcKdAkzSAHHhTajI0AZ
+         xNKg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1766139106; x=1766743906;
+        h=mime-version:content-transfer-encoding:subject:to:from:date
+         :message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to;
+        bh=iHC44q0ZDiZdGQ30eJTSFiTOvLHbcrWxaXnNPpJIDl4=;
+        b=ZBfIKLYmwATwgxdoxU4T50YK0RFrgnMikbGlGUKJObmDmWCx2ZKODUStWWjCaS4S1M
+         qnxCxGFNRJdbJDiTwUI1Z1EFVy2uGN51HO1lpGAlcWXpKRMEduzZJWcmQzOwscKsyI/t
+         eULZw9m36zJ8QeAGyoZk28zagMN8nNS4yQcp4KxRegq41fbzxpvCMQfBGzpmzsgDWDB6
+         kvBH6WaUGUlIBkU3TAlKReYUzEAub+EelZfFybuNyrTfy9hgIe2Vk0Df7mKD99xvPOb0
+         M72C/e6Oy7QxJmoBTre0Hf0UM02NflEpdvnAi4eqPYC/K0LVveus7EC6EN81s97K7WrH
+         GVXg==
+X-Gm-Message-State: AOJu0YyoJaMP43r3l6OLM6Pr7SmjOwisbc2H42gIKzOHAvkZLMu1s5Xe
+	LAVehWjvq9hTdGeMT/o3+dki2MvNmFeGvq0rKAXLJcqRkpq3mrKGxyIDRgAKnjt26wo=
+X-Gm-Gg: AY/fxX4B9IGQwqNH/airkyDVawKciphzIVPJXl86CG8PvYCnG3WkuOVmBxlk5K15nhl
+	3vp2zYHnQZcXz4P0YIKj9+22YS3U0KXQYn3OuKKy2H2lmHeIZj24Dr33iYGc9deYNabZsCelqNY
+	J8zslssuYi08mbn2ZXdRothf1sDIwA0n+QkAIu/SJTm7tWCIITTs0TIhi6NQbP8iCo+KF/A2684
+	jpGHSmV9cLxjlGLCRvzuszlPWGbealZW/qjSK7FaidvBbh8zzlEH1qK494JY5f84htcFlL+20OZ
+	fpv8XXZBO3NPqi1wuQZ2Gq5dlPkQD0xMWJES92VNSD8keXt4DUY0PrY9GpiZU6U6ENLlt/FFJ8G
+	c9IoJM35msh3SHzerw1VIR9/QRfjAeEZmR95zOIND4AhfUoJmGBVOYE+RlTc+vN6JmFp6g8DvaH
+	m1gHeB8ON++L/HjeMZOxK930c/dIroSMgpc6OSjA==
+X-Google-Smtp-Source: AGHT+IHzvYyRmI45UhvnbdCv2zE50PuyK1l/qacoenKMYaU8CZFR+tU+PcSLVFAC2clX+2j4pMfxaQ==
+X-Received: by 2002:a05:600c:470a:b0:477:7b16:5f9f with SMTP id 5b1f17b1804b1-47d1958a61fmr18200745e9.31.1766139105964;
+        Fri, 19 Dec 2025 02:11:45 -0800 (PST)
+Return-Path: <mohamedyassinkoubi@gmail.com>
+Received: from [192.168.142.1] ([196.70.252.213])
+        by smtp.gmail.com with ESMTPSA id 5b1f17b1804b1-47be27b749esm88486305e9.14.2025.12.19.02.11.45
+        for <zouhairmk888@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Fri, 19 Dec 2025 02:11:45 -0800 (PST)
+Message-ID: <694524e1.7b0a0220.23dcf7.3793@mx.google.com>
+Date: Fri, 19 Dec 2025 02:11:45 -0800 (PST)
+From: mohamedyassinkoubi@gmail.com
+To: zouhairmk888@gmail.com
+Subject: Message pour koubi yassine
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+salam
